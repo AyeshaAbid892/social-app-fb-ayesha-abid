@@ -36,6 +36,12 @@
 | Live demo link | [[Live Demo](https://social-app-ayesha-abid.vercel.app)] |
 | Loom video link | [[Live Demo](https://social-app-ayesha-abid.vercel.app)] |
 
+<img width="1379" height="702" alt="image" src="https://github.com/user-attachments/assets/62cfc84c-5396-4b40-969b-f9ac14b51c63" />
+
+
+
+
+
 
 ## Table of Contents
 
@@ -73,11 +79,20 @@
 
 ---
 
+<img width="1382" height="654" alt="image" src="https://github.com/user-attachments/assets/982bd7e9-5dd8-44e3-b946-b451f837c653" />
+
+
+
+
 ## 1. Overview
 
 >**SocialApp** is a Facebook-inspired social media platform built entirely with **React on the frontend — no backend, no Firebase, no Supabase, no external database.** Every piece of data (users, posts, comments, likes, friends, notifications, stories, bookmarks) lives in the browser's `localStorage` and is read/written through a single, centralized storage layer (`src/utils/storage.js`).
 
 >The project satisfies every requirement in the assignment brief — authentication, a public feed, full post CRUD with draft/publish states, likes and comments, public profiles, a protected dashboard, and a reusable component library — and then goes further with a set of optional, self-contained modules (stories, a friends system, notifications, dark mode, global search, and more) that were built to practice real product-engineering patterns beyond the minimum spec.
+
+
+
+<img width="1378" height="701" alt="image" src="https://github.com/user-attachments/assets/bd773420-49ee-4c42-9672-de9e58af50ff" />
 
 ## 2. Requirement Compliance Matrix
 
@@ -97,6 +112,8 @@
 | `React.lazy` + `Suspense` for code-splitting | ✅ | Every route in `App.jsx` is `lazy()`-loaded inside one `Suspense` boundary — confirmed by `npm run build` producing a separate chunk per page |
 | No Bootstrap / MUI / Ant / jQuery / backend / external DB | ✅ | Verified — none of these appear anywhere in `package.json` or the source |
 
+<img width="1383" height="609" alt="image" src="https://github.com/user-attachments/assets/e8c53efe-9f5c-46dd-baf2-d75ed1e2869b" />
+
 ## Auth (10 marks)
 
 | Requirement | Status |
@@ -106,6 +123,11 @@
 | Login: email + password match, inline "Invalid email or password" error | ✅ |
 | Logout clears session | ✅ |
 | Session persists across a page refresh | ✅ (`useState(() => storage.getCurrentUser())` on init) |
+
+<img width="1376" height="654" alt="image" src="https://github.com/user-attachments/assets/e5d75ab0-c22f-46a2-92b2-f4af466f620c" />
+
+<img width="1380" height="595" alt="image" src="https://github.com/user-attachments/assets/287f3ae0-3c98-41bc-b66e-bb04e7925e2e" />
+
 
 ## Feed Page (8 marks)
 
@@ -128,6 +150,13 @@
 | "Save as Draft" sets `isDraft: true`, clears the form, stays on the page | ✅ |
 | "Publish" sets `isDraft: false`, redirects to the feed, post appears immediately | ✅ |
 
+<img width="1382" height="618" alt="image" src="https://github.com/user-attachments/assets/0cfcecb2-b830-4213-b84b-cb1c2f0dd46e" />
+
+<img width="1380" height="565" alt="image" src="https://github.com/user-attachments/assets/5c67d035-9094-4c2c-ba52-689682e25c7d" />
+
+
+<img width="1381" height="668" alt="image" src="https://github.com/user-attachments/assets/ab270ffd-5693-4a42-b1fd-b02cc47a0ee6" />
+
 ## Post Management (10 marks)
 
 | Requirement | Status |
@@ -138,6 +167,10 @@
 | Delete uses a **custom modal**, never the browser's `confirm()` | ✅ |
 | Drafts show a "Publish" button | ✅ |
 | Empty state: "You haven't created any posts yet…" | ✅ |
+
+<img width="1384" height="381" alt="image" src="https://github.com/user-attachments/assets/afc8cf8a-824b-47a7-8e62-917c7c634637" />
+
+
 
 ## Post Detail (10 marks)
 
@@ -150,6 +183,15 @@
 | Users can delete only their own comments | ✅ |
 | "X Comments" counter above the list | ✅ |
 
+
+<img width="1377" height="556" alt="image" src="https://github.com/user-attachments/assets/40ceba9e-2ca3-417d-8e61-5d743bfac03f" />
+
+<img width="1381" height="671" alt="image" src="https://github.com/user-attachments/assets/3bf33500-ab07-4980-82a1-a5f4f740cf63" />
+
+
+
+
+
 ## Profile Page (8 marks)
 
 | Requirement | Status |
@@ -159,6 +201,9 @@
 | "Edit Profile" button shown only to the profile owner, linking to `/dashboard/settings` | ✅ |
 | Empty state: "No public posts yet" | ✅ |
 
+<img width="1378" height="670" alt="image" src="https://github.com/user-attachments/assets/b4858a8e-5638-4f96-83ec-e701af3071e3" />
+
+
 ## Profile Settings (7 marks)
 
 | Requirement | Status |
@@ -167,6 +212,8 @@
 | Avatar upload with live preview | ✅ |
 | Save updates `localStorage` **and** `AuthContext`, so the navbar updates instantly, no reload | ✅ |
 | Success message: "Profile updated successfully" | ✅ |
+
+<img width="1378" height="708" alt="image" src="https://github.com/user-attachments/assets/ca2e4dd7-b74a-4595-a2e5-d2922450b989" />
 
 ## Protected Routes (5 marks)
 
@@ -194,7 +241,10 @@
 | Responsive on mobile and desktop | ✅ — mobile-first utility classes, responsive nav/sidebar behavior |
 | Dark mode | ✅ (bonus — `dark:` variants throughout, toggle persists) |
 
+<img width="1379" height="662" alt="image" src="https://github.com/user-attachments/assets/1cb905dd-de47-4275-8b69-b4349ded29af" />
 
+
+<img width="1375" height="705" alt="image" src="https://github.com/user-attachments/assets/cfc81a32-4c8d-412b-aeb1-ea1ebea1fc9c" />
 
 
 
@@ -211,6 +261,7 @@
 | clsx | 2 | Conditional className composition |
 | localStorage | Browser native | The entire "database" |
 
+<img width="1387" height="709" alt="image" src="https://github.com/user-attachments/assets/477c9801-ff61-4271-a3eb-8d078a4f32b6" />
 
 
 ## 3. How to Run Locally
@@ -229,6 +280,8 @@ npm run build     # production build → dist/
 npm run preview   # preview the production build locally
 npm run lint       # run oxlint across src/
 ```
+
+<img width="1375" height="583" alt="image" src="https://github.com/user-attachments/assets/0b319854-da1b-4a46-ba9b-5766e578a483" />
 
 ## 4. Architecture & Folder Structure
 
@@ -269,6 +322,9 @@ social-app/
 ├── tailwind.config.js
 └── vite.config.js
 ```
+
+<img width="1380" height="690" alt="image" src="https://github.com/user-attachments/assets/2db469cc-0c77-4d40-8c1e-25f163e54947" />
+
 
 **Design principle:** 
 >every component that needs data calls a **hook** (`usePosts`, `useAuth`, …), never `localStorage` directly. Every hook calls **`storage.js`**, never `localStorage` directly. This one-way dependency chain (`component → hook → storage.js → localStorage`) is what keeps the codebase testable and makes it trivial to swap `localStorage` for a real API later — only `storage.js` would need to change.
@@ -311,6 +367,8 @@ social-app/
 
 >Bonus modules add their own namespaced keys the same way (`friends`, `friendRequests`, `notifications`, `stories`, `bookmarks`) — all read/written exclusively through `storage.js`.
 
+<img width="1379" height="672" alt="image" src="https://github.com/user-attachments/assets/b9367fae-af7a-42a5-8628-3591d6dfec3d" />
+
 ## 6. Route Map
 
 | Route | Access | Page |
@@ -326,6 +384,9 @@ social-app/
 | `/dashboard/edit/:postId` | Protected | EditPost |
 | `/dashboard/settings` | Protected | ProfileSettings |
 | `*` | Public | NotFoundPage (404) |
+
+<img width="1379" height="492" alt="image" src="https://github.com/user-attachments/assets/4b9fefea-9d48-40ca-92c2-a15dc4064fbe" />
+
 
 ## 7. Authentication Flow, Step by Step
 
@@ -348,6 +409,8 @@ social-app/
 >- **Dashboard → Create/Edit Post** — shared `<PostForm>` component; Create resets itself after a draft save, Edit pre-fills from the existing post and redirects away if the current user isn't the owner.
 >- **Dashboard → Settings** — pre-filled profile form with a live 150-character bio counter and avatar preview; writes through `updateCurrentUser()` so the navbar reflects changes with zero reloads.
 
+<img width="1384" height="647" alt="image" src="https://github.com/user-attachments/assets/18dc2282-d8ed-4adb-a992-514f7a12d875" />
+
 ## 8. Reusable Component API
 
 | Component | Key Props |
@@ -367,6 +430,8 @@ social-app/
 >- **`useLocalStorage(key, initialValue)`** — generic `useState`-like hook that mirrors its value into `localStorage` automatically.
 >- **`useFriends`, `useNotifications`, `useStories`** — bonus modules following the exact same pattern as `usePosts`, for consistency across the codebase.
 
+<img width="1380" height="614" alt="image" src="https://github.com/user-attachments/assets/08caa29d-8c71-4107-b166-f3983ed7d189" />
+
 ## 10. Bonus Features Implemented
 
 >All 6 optional add-ons from the assignment are done (only 5 were required):
@@ -380,6 +445,8 @@ social-app/
 
 >Beyond the required bonus list, the project also includes (explicitly out of scope for grading, listed here only for transparency): a friends system, notifications, 24-hour stories, global search, and a settings hub. These are scaffolded behind the same `RequireAuth` guard and don't interfere with any graded requirement.
 
+<img width="1384" height="627" alt="image" src="https://github.com/user-attachments/assets/ce97ee92-057e-49ee-ab17-e87602bec8e6" />
+
 ## 11. Code Quality & Engineering Practices
 
 >- **Single data gateway** — `storage.js` is the only file that touches `window.localStorage`. Every hook and component goes through it.
@@ -388,6 +455,8 @@ social-app/
 >- **Clean lint pass** — `npx oxlint src` returns **0 errors** (a small number of intentional `exhaustive-deps` notices on cache-buster dependencies remain — a well-known, deliberate pattern, not a bug).
 >- **Clean production build** — `npm run build` completes with no warnings besides Vite's own plugin-timing notice, and correctly emits a separate chunk per lazy-loaded route.
 >- **Consistent design tokens** — a single `brand` color scale in `tailwind.config.js`, reused everywhere instead of one-off hex values.
+
+<img width="1381" height="623" alt="image" src="https://github.com/user-attachments/assets/652a3a1c-f33c-4dd5-b2ba-a0dc789d84b5" />
 
 ## 12. Known Limitations
 

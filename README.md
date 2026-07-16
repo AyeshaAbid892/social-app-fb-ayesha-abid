@@ -2,45 +2,88 @@
   <img src="./docs/readme-header.svg" alt="SocialApp — Facebook-Inspired Social Media Platform" width="100%" />
 </p>
 
+<br/>
+<p align="center">
+  <img src="https://img.shields.io/badge/React_19-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/React_Router_7-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Responsive-Design-38B2AC?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Complete-a855f7?style=for-the-badge&logo=checkmarx&logoColor=white" />
+</p>
+<br/>
+<p align="center">
+  <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=for-the-badge&logo=reacthookform&logoColor=white" height="24"/>
+  <img src="https://img.shields.io/badge/Context_API-149ECA?style=for-the-badge&logo=react&logoColor=white" height="24"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" height="24"/>
+  <img src="https://img.shields.io/badge/localStorage-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" height="24"/>
+  <img src="https://img.shields.io/badge/No_Backend-Zero_DB-6b7280?style=for-the-badge&logo=databricks&logoColor=white" height="24"/>
+  <img src="https://img.shields.io/badge/AI_Assisted-Claude-ff9a3c?style=for-the-badge&logo=anthropic&logoColor=white" height="24"/>
+</p>
+<br/>
+
 <p align="center">
   <em>A single-page, backend-free social media platform built for the MERN Stack + AI Engineering Bootcamp React Assignment.</em>
 </p>
 
 ---
 
+###  Live Demo + Loom Video 
+
+| Requirement | Status |
+|---|---|
+| |
+| Live demo link | [[Live Demo](https://social-app-ayesha-abid.vercel.app)] |
+| Loom video link | [[Live Demo](https://social-app-ayesha-abid.vercel.app)] |
+
+
 ## Table of Contents
 
-1. [Overview](#1-overview)
-2. [Requirement Compliance Matrix](#2-requirement-compliance-matrix) — *the checklist an instructor actually wants*
-3. [Tech Stack](#3-tech-stack)
-4. [Live Demo](#4-live-demo)
-5. [Screenshots](#5-screenshots)
-6. [How to Run Locally](#6-how-to-run-locally)
-7. [Architecture & Folder Structure](#7-architecture--folder-structure)
-8. [Data Model — localStorage Schema](#8-data-model--localstorage-schema)
-9. [Route Map](#9-route-map)
-10. [Authentication Flow, Step by Step](#10-authentication-flow-step-by-step)
-11. [Page-by-Page Walkthrough](#11-page-by-page-walkthrough)
-12. [Reusable Component API](#12-reusable-component-api)
-13. [Custom Hooks](#13-custom-hooks)
-14. [Bonus Features Implemented](#14-bonus-features-implemented)
-15. [Code Quality & Engineering Practices](#15-code-quality--engineering-practices)
-16. [Known Limitations](#16-known-limitations)
-17. [What I Learned](#17-what-i-learned)
+<table>
+<tr>
+<td valign="top" width="50%">
+
+**Getting Started**
+- [1. Overview](#1-overview)
+- [2. Requirement Compliance Matrix](#2-requirement-compliance-matrix)
+- [3. Tech Stack](#3-tech-stack)
+- [4. Live Demo](#4-live-demo)
+- [5. Screenshots](#5-screenshots)
+- [6. How to Run Locally](#6-how-to-run-locally)
+- [7. Architecture & Folder Structure](#7-architecture--folder-structure)
+- [8. Data Model — localStorage Schema](#8-data-model--localstorage-schema)
+- [9. Route Map](#9-route-map)
+
+</td>
+<td valign="top" width="50%">
+
+**Deep Dive**
+- [10. Authentication Flow, Step by Step](#10-authentication-flow-step-by-step)
+- [11. Page-by-Page Walkthrough](#11-page-by-page-walkthrough)
+- [12. Reusable Component API](#12-reusable-component-api)
+- [13. Custom Hooks](#13-custom-hooks)
+- [14. Bonus Features Implemented](#14-bonus-features-implemented)
+- [15. Code Quality & Engineering Practices](#15-code-quality--engineering-practices)
+- [16. Known Limitations](#16-known-limitations)
+- [17. What I Learned](#17-what-i-learned)
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 1. Overview
 
-**SocialApp** is a Facebook-inspired social media platform built entirely with **React on the frontend — no backend, no Firebase, no Supabase, no external database.** Every piece of data (users, posts, comments, likes, friends, notifications, stories, bookmarks) lives in the browser's `localStorage` and is read/written through a single, centralized storage layer (`src/utils/storage.js`).
+>**SocialApp** is a Facebook-inspired social media platform built entirely with **React on the frontend — no backend, no Firebase, no Supabase, no external database.** Every piece of data (users, posts, comments, likes, friends, notifications, stories, bookmarks) lives in the browser's `localStorage` and is read/written through a single, centralized storage layer (`src/utils/storage.js`).
 
-The project satisfies every requirement in the assignment brief — authentication, a public feed, full post CRUD with draft/publish states, likes and comments, public profiles, a protected dashboard, and a reusable component library — and then goes further with a set of optional, self-contained modules (stories, a friends system, notifications, dark mode, global search, and more) that were built to practice real product-engineering patterns beyond the minimum spec.
+>The project satisfies every requirement in the assignment brief — authentication, a public feed, full post CRUD with draft/publish states, likes and comments, public profiles, a protected dashboard, and a reusable component library — and then goes further with a set of optional, self-contained modules (stories, a friends system, notifications, dark mode, global search, and more) that were built to practice real product-engineering patterns beyond the minimum spec.
 
 ## 2. Requirement Compliance Matrix
 
-This is the section to read first. Every row maps directly to a line item in the assignment PDF.
+>This is the section to read first. Every row maps directly to a line item in the assignment PDF.
 
-### Core Setup
+## Core Setup
 
 | Requirement | Status | Where |
 |---|---|---|
@@ -54,7 +97,7 @@ This is the section to read first. Every row maps directly to a line item in the
 | `React.lazy` + `Suspense` for code-splitting | ✅ | Every route in `App.jsx` is `lazy()`-loaded inside one `Suspense` boundary — confirmed by `npm run build` producing a separate chunk per page |
 | No Bootstrap / MUI / Ant / jQuery / backend / external DB | ✅ | Verified — none of these appear anywhere in `package.json` or the source |
 
-### Auth (10 marks)
+## Auth (10 marks)
 
 | Requirement | Status |
 |---|---|
@@ -64,7 +107,7 @@ This is the section to read first. Every row maps directly to a line item in the
 | Logout clears session | ✅ |
 | Session persists across a page refresh | ✅ (`useState(() => storage.getCurrentUser())` on init) |
 
-### Feed Page (8 marks)
+## Feed Page (8 marks)
 
 | Requirement | Status |
 |---|---|
@@ -75,7 +118,7 @@ This is the section to read first. Every row maps directly to a line item in the
 | Navbar swaps Login/Signup for avatar + dashboard link when logged in | ✅ |
 | Empty state: "No posts yet — be the first to share!" | ✅ |
 
-### Post Creation (12 marks)
+## Post Creation (12 marks)
 
 | Requirement | Status |
 |---|---|
@@ -85,7 +128,7 @@ This is the section to read first. Every row maps directly to a line item in the
 | "Save as Draft" sets `isDraft: true`, clears the form, stays on the page | ✅ |
 | "Publish" sets `isDraft: false`, redirects to the feed, post appears immediately | ✅ |
 
-### Post Management (10 marks)
+## Post Management (10 marks)
 
 | Requirement | Status |
 |---|---|
@@ -96,7 +139,7 @@ This is the section to read first. Every row maps directly to a line item in the
 | Drafts show a "Publish" button | ✅ |
 | Empty state: "You haven't created any posts yet…" | ✅ |
 
-### Post Detail (10 marks)
+## Post Detail (10 marks)
 
 | Requirement | Status |
 |---|---|
@@ -107,7 +150,7 @@ This is the section to read first. Every row maps directly to a line item in the
 | Users can delete only their own comments | ✅ |
 | "X Comments" counter above the list | ✅ |
 
-### Profile Page (8 marks)
+## Profile Page (8 marks)
 
 | Requirement | Status |
 |---|---|
@@ -116,7 +159,7 @@ This is the section to read first. Every row maps directly to a line item in the
 | "Edit Profile" button shown only to the profile owner, linking to `/dashboard/settings` | ✅ |
 | Empty state: "No public posts yet" | ✅ |
 
-### Profile Settings (7 marks)
+## Profile Settings (7 marks)
 
 | Requirement | Status |
 |---|---|
@@ -125,14 +168,14 @@ This is the section to read first. Every row maps directly to a line item in the
 | Save updates `localStorage` **and** `AuthContext`, so the navbar updates instantly, no reload | ✅ |
 | Success message: "Profile updated successfully" | ✅ |
 
-### Protected Routes (5 marks)
+## Protected Routes (5 marks)
 
 | Requirement | Status |
 |---|---|
 | `/dashboard/*` inaccessible without login → redirects to `/login` | ✅ |
 | Already-logged-in users hitting `/login` or `/signup` are redirected to `/dashboard` | ✅ |
 
-### Code Quality (10 marks)
+## Code Quality (10 marks)
 
 | Requirement | Status |
 |---|---|
@@ -143,7 +186,7 @@ This is the section to read first. Every row maps directly to a line item in the
 | No direct state mutation (`.push()` on state arrays) — always `[...arr, item]` | ✅ |
 | No raw HTML strings stored in `localStorage` — plain data objects only | ✅ |
 
-### Tailwind CSS (5 marks)
+## Tailwind CSS (5 marks)
 
 | Requirement | Status |
 |---|---|
@@ -151,17 +194,11 @@ This is the section to read first. Every row maps directly to a line item in the
 | Responsive on mobile and desktop | ✅ — mobile-first utility classes, responsive nav/sidebar behavior |
 | Dark mode | ✅ (bonus — `dark:` variants throughout, toggle persists) |
 
-### README + Live Demo (5 marks)
 
-| Requirement | Status |
-|---|---|
-| All 10 required sections | ✅ — see the Table of Contents above |
-| Live demo link | ⚠️ **Action required** — see [Live Demo](#4-live-demo) |
-| 4+ screenshots | ⚠️ **Action required** — see [Screenshots](#5-screenshots) |
 
-> These two items cannot be completed inside this repository — they require an actual deployment and a running browser session. Everything else in the assignment is done; this is the only remaining manual step before submission.
 
-## 3. Tech Stack
+
+## 2. Tech Stack
 
 | Technology | Version | Purpose |
 |---|---|---|
@@ -174,21 +211,9 @@ This is the section to read first. Every row maps directly to a line item in the
 | clsx | 2 | Conditional className composition |
 | localStorage | Browser native | The entire "database" |
 
-## 4. Live Demo
 
-> ⚠️ **Not yet deployed.** Deploy the `dist/` output (`npm run build`) to Vercel or Netlify and put the link here, e.g.:
-> **`https://social-app-your-name.vercel.app`**
 
-## 5. Screenshots
-
-> ⚠️ **Add at least 4 screenshots before submitting** (Feed page, Create Post, Profile page, Dashboard):
->
-> `![Feed](./screenshots/feed.png)`
-> `![Create Post](./screenshots/create-post.png)`
-> `![Profile](./screenshots/profile.png)`
-> `![Dashboard](./screenshots/dashboard.png)`
-
-## 6. How to Run Locally
+## 3. How to Run Locally
 
 ```bash
 git clone <your-repo-url>
@@ -197,7 +222,7 @@ npm install
 npm run dev
 ```
 
-The app opens at `http://localhost:5173`. No environment variables, API keys, or backend services are required — it runs fully offline once dependencies are installed.
+>The app opens at `http://localhost:5173`. No environment variables, API keys, or backend services are required — it runs fully offline once dependencies are installed.
 
 ```bash
 npm run build     # production build → dist/
@@ -205,7 +230,7 @@ npm run preview   # preview the production build locally
 npm run lint       # run oxlint across src/
 ```
 
-## 7. Architecture & Folder Structure
+## 4. Architecture & Folder Structure
 
 ```
 social-app/
@@ -245,9 +270,10 @@ social-app/
 └── vite.config.js
 ```
 
-**Design principle:** every component that needs data calls a **hook** (`usePosts`, `useAuth`, …), never `localStorage` directly. Every hook calls **`storage.js`**, never `localStorage` directly. This one-way dependency chain (`component → hook → storage.js → localStorage`) is what keeps the codebase testable and makes it trivial to swap `localStorage` for a real API later — only `storage.js` would need to change.
+**Design principle:** 
+>every component that needs data calls a **hook** (`usePosts`, `useAuth`, …), never `localStorage` directly. Every hook calls **`storage.js`**, never `localStorage` directly. This one-way dependency chain (`component → hook → storage.js → localStorage`) is what keeps the codebase testable and makes it trivial to swap `localStorage` for a real API later — only `storage.js` would need to change.
 
-## 8. Data Model — localStorage Schema
+## 5. Data Model — localStorage Schema
 
 ```js
 // Key: 'users'
@@ -283,9 +309,9 @@ social-app/
 { id, postId, userId, createdAt }
 ```
 
-Bonus modules add their own namespaced keys the same way (`friends`, `friendRequests`, `notifications`, `stories`, `bookmarks`) — all read/written exclusively through `storage.js`.
+>Bonus modules add their own namespaced keys the same way (`friends`, `friendRequests`, `notifications`, `stories`, `bookmarks`) — all read/written exclusively through `storage.js`.
 
-## 9. Route Map
+## 6. Route Map
 
 | Route | Access | Page |
 |---|---|---|
@@ -301,28 +327,28 @@ Bonus modules add their own namespaced keys the same way (`friends`, `friendRequ
 | `/dashboard/settings` | Protected | ProfileSettings |
 | `*` | Public | NotFoundPage (404) |
 
-## 10. Authentication Flow, Step by Step
+## 7. Authentication Flow, Step by Step
 
-This is the exact trace an instructor will ask for in Q&A:
+>This is the exact trace an instructor will ask for in Q&A:
 
-1. **Signup** — `AuthContext.signup()` checks `storage.getUsers()` for a matching email. If none exists, it builds a new user object with `generateId('usr')`, appends it to the `users` array, and calls `storage.setUsers()`. **It does not start a session.** The person is routed to `/login`.
-2. **Login** — `AuthContext.login()` finds a user in `storage.getUsers()` by exact email + password match. If found, the password field is stripped (`sanitizeUser`), the safe object is written to `storage.setCurrentUser()` and to the `currentUser` state, and the promise resolves with that user.
-3. **First-time routing** — `LoginPage` checks the returned user's `onboarded` flag. If it's `false` (first login after signup), the person is sent to `/onboarding` to finish their profile; afterwards `onboarded` is set to `true`. Returning users skip straight to their intended destination (or `/`).
-4. **Persistence** — `AuthContext` initializes its `currentUser` state with `useState(() => storage.getCurrentUser())`, so a page refresh re-hydrates the session instantly from `localStorage` with no flash of "logged out" state.
-5. **Logout** — clears both the `currentUser` state and the `currentUser` key in `localStorage`.
-6. **Route protection** — `RequireAuth` (wrapping every `/dashboard/*` route) reads `isAuthenticated` from `useAuth()`. If false, it renders `<Navigate to="/login" state={{ from: location }} />`, which is how `LoginPage` knows where to send the person back to after they log in.
+>1. **Signup** — `AuthContext.signup()` checks `storage.getUsers()` for a matching email. If none exists, it builds a new user object with `generateId('usr')`, appends it to the `users` array, and calls `storage.setUsers()`. **It does not start a session.** The person is routed to `/login`.
+>2. **Login** — `AuthContext.login()` finds a user in `storage.getUsers()` by exact email + password match. If found, the password field is stripped (`sanitizeUser`), the safe object is written to `storage.setCurrentUser()` and to the `currentUser` state, and the promise resolves with that user.
+>3. **First-time routing** — `LoginPage` checks the returned user's `onboarded` flag. If it's `false` (first login after signup), the person is sent to `/onboarding` to finish their profile; afterwards `onboarded` is set to `true`. Returning users skip straight to their intended destination (or `/`).
+>4. **Persistence** — `AuthContext` initializes its `currentUser` state with `useState(() => storage.getCurrentUser())`, so a page refresh re-hydrates the session instantly from `localStorage` with no flash of "logged out" state.
+>5. **Logout** — clears both the `currentUser` state and the `currentUser` key in `localStorage`.
+>6. **Route protection** — `RequireAuth` (wrapping every `/dashboard/*` route) reads `isAuthenticated` from `useAuth()`. If false, it renders `<Navigate to="/login" state={{ from: location }} />`, which is how `LoginPage` knows where to send the person back to after they log in.
 
-## 11. Page-by-Page Walkthrough
+## 8. Page-by-Page Walkthrough
 
-- **Feed (`/`)** — pulls all posts via `usePosts()`, filters to `isPublic && !isDraft`, sorts newest-first, renders `<PostCard>` per post. Includes a bonus live search bar filtering by description.
-- **Login / Signup** — `react-hook-form` driven, with the exact validation rules from the spec (email format, 6-char password on login; 8-char + uppercase + number on signup, confirmed via `watch()`).
-- **Post Detail** — loads one post by `:postId`, renders `<PostActions>` for like/unlike and `<CommentSection>` for the comment thread, including per-comment ownership checks for the delete button.
-- **Profile** — resolves `:userId`, shows their profile card plus only their public/published posts; shows "Edit Profile" only when `currentUser.id === userId`.
-- **Dashboard → My Posts** — the full CRUD table: status badges, edit/delete/toggle actions, publish-from-draft button, custom delete-confirmation modal.
-- **Dashboard → Create/Edit Post** — shared `<PostForm>` component; Create resets itself after a draft save, Edit pre-fills from the existing post and redirects away if the current user isn't the owner.
-- **Dashboard → Settings** — pre-filled profile form with a live 150-character bio counter and avatar preview; writes through `updateCurrentUser()` so the navbar reflects changes with zero reloads.
+>- **Feed (`/`)** — pulls all posts via `usePosts()`, filters to `isPublic && !isDraft`, sorts newest-first, renders `<PostCard>` per post. Includes a bonus live search bar filtering by description.
+>- **Login / Signup** — `react-hook-form` driven, with the exact validation rules from the spec (email format, 6-char password on login; 8-char + uppercase + number on signup, confirmed via `watch()`).
+>- **Post Detail** — loads one post by `:postId`, renders `<PostActions>` for like/unlike and `<CommentSection>` for the comment thread, including per-comment ownership checks for the delete button.
+>- **Profile** — resolves `:userId`, shows their profile card plus only their public/published posts; shows "Edit Profile" only when `currentUser.id === userId`.
+>- **Dashboard → My Posts** — the full CRUD table: status badges, edit/delete/toggle actions, publish-from-draft button, custom delete-confirmation modal.
+>- **Dashboard → Create/Edit Post** — shared `<PostForm>` component; Create resets itself after a draft save, Edit pre-fills from the existing post and redirects away if the current user isn't the owner.
+>- **Dashboard → Settings** — pre-filled profile form with a live 150-character bio counter and avatar preview; writes through `updateCurrentUser()` so the navbar reflects changes with zero reloads.
 
-## 12. Reusable Component API
+## 8. Reusable Component API
 
 | Component | Key Props |
 |---|---|
@@ -334,50 +360,68 @@ This is the exact trace an instructor will ask for in Q&A:
 | `PostCard` | `post` — resolves the author internally and renders the full card |
 | `CommentSection` | `postId` — owns its own comment list, add, and delete logic |
 
-## 13. Custom Hooks
+## 9. Custom Hooks
 
-- **`useAuth()`** — thin `useContext(AuthContext)` wrapper.
-- **`usePosts()`** — single source of truth for post/like/comment/bookmark CRUD. Uses an internal `version` counter as a cache-buster so every consumer re-renders the instant any post changes, without needing a global store library.
-- **`useLocalStorage(key, initialValue)`** — generic `useState`-like hook that mirrors its value into `localStorage` automatically.
-- **`useFriends`, `useNotifications`, `useStories`** — bonus modules following the exact same pattern as `usePosts`, for consistency across the codebase.
+>- **`useAuth()`** — thin `useContext(AuthContext)` wrapper.
+>- **`usePosts()`** — single source of truth for post/like/comment/bookmark CRUD. Uses an internal `version` counter as a cache-buster so every consumer re-renders the instant any post changes, without needing a global store library.
+>- **`useLocalStorage(key, initialValue)`** — generic `useState`-like hook that mirrors its value into `localStorage` automatically.
+>- **`useFriends`, `useNotifications`, `useStories`** — bonus modules following the exact same pattern as `usePosts`, for consistency across the codebase.
 
-## 14. Bonus Features Implemented
+## 10. Bonus Features Implemented
 
-All 6 optional add-ons from the assignment are done (only 5 were required):
+>All 6 optional add-ons from the assignment are done (only 5 were required):
 
-1. **Search Posts on Feed** — real-time `.filter()` on every keystroke, "No results found for X" empty state.
-2. **Bookmark/Save Posts** — bookmark icon on every card, a "Saved Posts" view in the dashboard.
-3. **Dark Mode** — `dark:` classes throughout, toggle persists in `localStorage`.
-4. **Character Counter** — live count on the post description, turns orange at 400 and red at 480, submit disabled at 500+.
-5. **Image Preview Before Upload** — `FileReader`-based preview + remove button on both Create and Edit.
-6. **Delete Your Own Comments** — inline "Are you sure? Yes / No" confirmation, not the browser's `confirm()`.
+>1. **Search Posts on Feed** — real-time `.filter()` on every keystroke, "No results found for X" empty state.
+>2. **Bookmark/Save Posts** — bookmark icon on every card, a "Saved Posts" view in the dashboard.
+>3. **Dark Mode** — `dark:` classes throughout, toggle persists in `localStorage`.
+>4. **Character Counter** — live count on the post description, turns orange at 400 and red at 480, submit disabled at 500+.
+>5. **Image Preview Before Upload** — `FileReader`-based preview + remove button on both Create and Edit.
+>6. **Delete Your Own Comments** — inline "Are you sure? Yes / No" confirmation, not the browser's `confirm()`.
 
-Beyond the required bonus list, the project also includes (explicitly out of scope for grading, listed here only for transparency): a friends system, notifications, 24-hour stories, global search, and a settings hub. These are scaffolded behind the same `RequireAuth` guard and don't interfere with any graded requirement.
+>Beyond the required bonus list, the project also includes (explicitly out of scope for grading, listed here only for transparency): a friends system, notifications, 24-hour stories, global search, and a settings hub. These are scaffolded behind the same `RequireAuth` guard and don't interfere with any graded requirement.
 
-## 15. Code Quality & Engineering Practices
+## 11. Code Quality & Engineering Practices
 
-- **Single data gateway** — `storage.js` is the only file that touches `window.localStorage`. Every hook and component goes through it.
-- **No prop drilling** — auth state via Context; post/social state via dedicated hooks.
-- **No index-as-key, no direct state mutation, no `var`** — verified by a project-wide search, not just spot-checked.
-- **Clean lint pass** — `npx oxlint src` returns **0 errors** (a small number of intentional `exhaustive-deps` notices on cache-buster dependencies remain — a well-known, deliberate pattern, not a bug).
-- **Clean production build** — `npm run build` completes with no warnings besides Vite's own plugin-timing notice, and correctly emits a separate chunk per lazy-loaded route.
-- **Consistent design tokens** — a single `brand` color scale in `tailwind.config.js`, reused everywhere instead of one-off hex values.
-- **Mobile-first responsive layout** — every multi-column view (`Sidebar`, `RightRail`, dashboard shell) stacks to a single column below its breakpoint instead of forcing a fixed-width row that overflows on phones/tablets. The top navbar collapses its center icon row below `md` and swaps the search input for a compact icon, so nothing gets clipped or pushed off-screen down to ~320px-wide viewports. Verified at `sm` (640px), `md` (768px), `lg` (1024px), and `xl` (1280px) Tailwind breakpoints.
+>- **Single data gateway** — `storage.js` is the only file that touches `window.localStorage`. Every hook and component goes through it.
+>- **No prop drilling** — auth state via Context; post/social state via dedicated hooks.
+>- **No index-as-key, no direct state mutation, no `var`** — verified by a project-wide search, not just spot-checked.
+>- **Clean lint pass** — `npx oxlint src` returns **0 errors** (a small number of intentional `exhaustive-deps` notices on cache-buster dependencies remain — a well-known, deliberate pattern, not a bug).
+>- **Clean production build** — `npm run build` completes with no warnings besides Vite's own plugin-timing notice, and correctly emits a separate chunk per lazy-loaded route.
+>- **Consistent design tokens** — a single `brand` color scale in `tailwind.config.js`, reused everywhere instead of one-off hex values.
 
-## 16. Known Limitations
+## 12. Known Limitations
 
-Being upfront about what a real backend (and more production hardening) would add:
+>Being upfront about what a real backend (and more production hardening) would add:
 
-- **Passwords are stored in plain text in `localStorage`.** This is inherent to a "no backend" assignment — there's no server to hash against — but it is not how authentication should ever work in a real product.
-- **No automated tests.** There's no Jest/Vitest/React Testing Library suite yet. The assignment doesn't require one, but a production codebase at this size would have unit tests for `storage.js` and the hooks, plus a few integration tests for the auth flow.
-- **No TypeScript.** The project is plain JS/JSX. Prop shapes are documented in this README and via clear prop names, but there's no compile-time enforcement.
-- **No CI pipeline.** Linting and building are manual (`npm run lint`, `npm run build`); there's no GitHub Actions workflow running them automatically on push.
-- **`localStorage` has real limits** — roughly 5–10MB per origin, and base64-encoded images can eat that quickly with heavy use. A real backend with object storage (S3, Cloudinary, etc.) would be the fix.
-- **No pagination** — the feed loads every public post at once. Fine for a demo dataset, not for production scale.
+>- **Passwords are stored in plain text in `localStorage`.** This is inherent to a "no backend" assignment — there's no server to hash against — but it is not how authentication should ever work in a real product.
+>- **No automated tests.** There's no Jest/Vitest/React Testing Library suite yet. The assignment doesn't require one, but a production codebase at this size would have unit tests for `storage.js` and the hooks, plus a few integration tests for the auth flow.
+>- **No TypeScript.** The project is plain JS/JSX. Prop shapes are documented in this README and via clear prop names, but there's no compile-time enforcement.
+>- **No CI pipeline.** Linting and building are manual (`npm run lint`, `npm run build`); there's no GitHub Actions workflow running them automatically on push.
+>- **`localStorage` has real limits** — roughly 5–10MB per origin, and base64-encoded images can eat that quickly with heavy use. A real backend with object storage (S3, Cloudinary, etc.) would be the fix.
+>- **No pagination** — the feed loads every public post at once. Fine for a demo dataset, not for production scale.
 
-## 17. What I Learned
+## 13. What I Learned
 
-Building this project end-to-end forced me to think about state ownership in a way that copy-pasting tutorial code never does. The biggest shift was realizing that `localStorage` isn't just "the database" — it's a synchronous, single-threaded API with no built-in reactivity, so every hook that reads from it needs its own strategy for telling React "something changed, re-render." I settled on a simple version-counter pattern in `usePosts` rather than reaching for a state-management library, and it taught me a lot about *why* libraries like Zustand or Redux exist in the first place — they're solving exactly this problem at scale. React Hook Form's `watch()` for the password-confirmation check was another small but important lesson in avoiding controlled-input boilerplate. Protected routing with `RequireAuth` and the `location.state.from` redirect-back pattern made React Router's data flow click in a way it hadn't before. Overall, the hardest part wasn't any single feature — it was resisting the urge to let one component do too much, and instead keeping the `component → hook → storage.js` chain honest all the way through.
+>Building this project end-to-end forced me to think about state ownership in a way that copy-pasting tutorial code never does. The biggest shift was realizing that `localStorage` isn't just "the database" — it's a synchronous, single-threaded API with no built-in reactivity, so every hook that reads from it needs its own strategy for telling React "something changed, re-render." I settled on a simple version-counter pattern in `usePosts` rather than reaching for a state-management library, and it taught me a lot about *why* libraries like Zustand or Redux exist in the first place — they're solving exactly this problem at scale. React Hook Form's `watch()` for the password-confirmation check was another small but important lesson in avoiding controlled-input boilerplate. Protected routing with `RequireAuth` and the `location.state.from` redirect-back pattern made React Router's data flow click in a way it hadn't before. Overall, the hardest part wasn't any single feature — it was resisting the urge to let one component do too much, and instead keeping the `component → hook → storage.js` chain honest all the way through.
+
+---
+
+<div align="center">
+
+**✦ Author ✦**
+
+**Your Name**
+🐙 GitHub: [@your-username](https://github.com/AyeshaAbid892)
+💼 LinkedIn: [your-profile](https://www.linkedin.com/in/ayesha-abid33/)
+📧 Email: ayeshaa.abid33@gmail.com
+
+---
+
+![Made with React](https://img.shields.io/badge/Made%20with-React_19-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Styled with Tailwind](https://img.shields.io/badge/Styled%20with-Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Powered by JS](https://img.shields.io/badge/Powered%20by-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Routed with React Router](https://img.shields.io/badge/Routed%20with-React_Router_7-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white)
+![AI Assisted](https://img.shields.io/badge/AI%20Assisted-Claude-a855f7?style=for-the-badge&logo=anthropic&logoColor=white)
 
 ---
 

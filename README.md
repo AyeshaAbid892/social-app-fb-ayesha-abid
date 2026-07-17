@@ -34,7 +34,7 @@
 |---|---|
 | |
 | Live demo link | [[Live Demo](https://social-app-ayesha-abid.vercel.app)] |
-| Loom video link | [[Live Demo](https://social-app-ayesha-abid.vercel.app)] |
+| Loom video link | [[Live Demo](https://www.loom.com/share/3e54eefec86a4bf2b74fe7f6380817f4)] |
 
 <img width="1379" height="702" alt="image" src="https://github.com/user-attachments/assets/62cfc84c-5396-4b40-969b-f9ac14b51c63" />
 
